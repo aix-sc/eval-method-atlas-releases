@@ -21,6 +21,6 @@ jobs:
           if gh release view "$TAG" >/dev/null 2>&1; then echo "$TAG はすでにあります"; exit 0; fi
           gh release create "$TAG" --target "$GITHUB_SHA" \
             dist/eval-method-atlas.mcpb dist/eval-method-atlas.mjs \
-            data/atlas-data.json.gz data/questions.json \
+            data/atlas-data.json.gz data/questions.json data/PROVENANCE.json \
             $(ls dist/papers.jsonl.gz 2>/dev/null) \
             --title "Eval Method Atlas $TAG" --notes-file RELEASE_NOTES.md

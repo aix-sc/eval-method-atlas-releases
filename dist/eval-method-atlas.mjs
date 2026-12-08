@@ -111,7 +111,7 @@ var TRAIT_TERMS = {
 };
 
 // src/core.mjs
-var VERSION = "0.1.0";
+var VERSION = "0.2.0";
 var DATA_URL = "https://github.com/aix-sc/eval-method-atlas-releases/releases/latest/download/atlas-data.json.gz";
 var DB = null;
 var isLoaded = () => !!DB;

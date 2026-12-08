@@ -1,0 +1,398 @@
+{
+  "generated": "2026-12-08",
+  "judge_models": [
+    "jev-1.14.0"
+  ],
+  "thresholds": {
+    "positive": 0.7,
+    "negative": 0.3,
+    "choice_min_confidence": 0.5
+  },
+  "chunk_aggregate": "max",
+  "analysis": {
+    "min_trait_papers": 30,
+    "min_pair_support": 5,
+    "fdr_q": 0.05
+  },
+  "coverage_by_venue_year": [
+    {
+      "venue": "aaai",
+      "year": 2024,
+      "listed": 2660,
+      "pdf_obtained": 2659,
+      "judged": 2659,
+      "coverage": 1.0
+    },
+    {
+      "venue": "aaai",
+      "year": 2025,
+      "listed": 3293,
+      "pdf_obtained": 3292,
+      "judged": 3292,
+      "coverage": 1.0
+    },
+    {
+      "venue": "aaai",
+      "year": 2026,
+      "listed": 4636,
+      "pdf_obtained": 4636,
+      "judged": 4636,
+      "coverage": 1.0
+    },
+    {
+      "venue": "acl",
+      "year": 2024,
+      "listed": 933,
+      "pdf_obtained": 925,
+      "judged": 925,
+      "coverage": 0.991
+    },
+    {
+      "venue": "acl",
+      "year": 2025,
+      "listed": 1700,
+      "pdf_obtained": 1668,
+      "judged": 1668,
+      "coverage": 0.981
+    },
+    {
+      "venue": "acl",
+      "year": 2026,
+      "listed": 2298,
+      "pdf_obtained": 2281,
+      "judged": 2281,
+      "coverage": 0.993
+    },
+    {
+      "venue": "cvpr",
+      "year": 2024,
+      "listed": 2715,
+      "pdf_obtained": 2697,
+      "judged": 2697,
+      "coverage": 0.993
+    },
+    {
+      "venue": "cvpr",
+      "year": 2025,
+      "listed": 2871,
+      "pdf_obtained": 2859,
+      "judged": 2859,
+      "coverage": 0.996
+    },
+    {
+      "venue": "cvpr",
+      "year": 2026,
+      "listed": 4042,
+      "pdf_obtained": 4016,
+      "judged": 4016,
+      "coverage": 0.994
+    },
+    {
+      "venue": "eccv",
+      "year": 2024,
+      "listed": 2386,
+      "pdf_obtained": 2303,
+      "judged": 2303,
+      "coverage": 0.965
+    },
+    {
+      "venue": "eccv",
+      "year": 2026,
+      "listed": 2315,
+      "pdf_obtained": 492,
+      "judged": 492,
+      "coverage": 0.213
+    },
+    {
+      "venue": "emnlp",
+      "year": 2024,
+      "listed": 1269,
+      "pdf_obtained": 1265,
+      "judged": 1264,
+      "coverage": 0.996
+    },
+    {
+      "venue": "emnlp",
+      "year": 2025,
+      "listed": 1809,
+      "pdf_obtained": 1808,
+      "judged": 1808,
+      "coverage": 0.999
+    },
+    {
+      "venue": "iccv",
+      "year": 2025,
+      "listed": 2699,
+      "pdf_obtained": 2676,
+      "judged": 2676,
+      "coverage": 0.991
+    },
+    {
+      "venue": "icde",
+      "year": 2024,
+      "listed": 426,
+      "pdf_obtained": 144,
+      "judged": 144,
+      "coverage": 0.338
+    },
+    {
+      "venue": "icde",
+      "year": 2025,
+      "listed": 344,
+      "pdf_obtained": 110,
+      "judged": 110,
+      "coverage": 0.32
+    },
+    {
+      "venue": "icde",
+      "year": 2026,
+      "listed": 319,
+      "pdf_obtained": 127,
+      "judged": 127,
+      "coverage": 0.398
+    },
+    {
+      "venue": "icdm",
+      "year": 2024,
+      "listed": 116,
+      "pdf_obtained": 43,
+      "judged": 43,
+      "coverage": 0.371
+    },
+    {
+      "venue": "icdm",
+      "year": 2025,
+      "listed": 180,
+      "pdf_obtained": 81,
+      "judged": 81,
+      "coverage": 0.45
+    },
+    {
+      "venue": "iclr",
+      "year": 2024,
+      "listed": 2260,
+      "pdf_obtained": 2245,
+      "judged": 2245,
+      "coverage": 0.993
+    },
+    {
+      "venue": "iclr",
+      "year": 2025,
+      "listed": 3704,
+      "pdf_obtained": 3676,
+      "judged": 3676,
+      "coverage": 0.992
+    },
+    {
+      "venue": "iclr",
+      "year": 2026,
+      "listed": 5351,
+      "pdf_obtained": 4025,
+      "judged": 4024,
+      "coverage": 0.752
+    },
+    {
+      "venue": "icml",
+      "year": 2024,
+      "listed": 2610,
+      "pdf_obtained": 2609,
+      "judged": 2609,
+      "coverage": 1.0
+    },
+    {
+      "venue": "icml",
+      "year": 2025,
+      "listed": 3257,
+      "pdf_obtained": 3247,
+      "judged": 3247,
+      "coverage": 0.997
+    },
+    {
+      "venue": "ijcai",
+      "year": 2024,
+      "listed": 988,
+      "pdf_obtained": 988,
+      "judged": 983,
+      "coverage": 0.995
+    },
+    {
+      "venue": "ijcai",
+      "year": 2025,
+      "listed": 1254,
+      "pdf_obtained": 1254,
+      "judged": 1252,
+      "coverage": 0.998
+    },
+    {
+      "venue": "ijcai",
+      "year": 2026,
+      "listed": 922,
+      "pdf_obtained": 922,
+      "judged": 921,
+      "coverage": 0.999
+    },
+    {
+      "venue": "kdd",
+      "year": 2024,
+      "listed": 595,
+      "pdf_obtained": 370,
+      "judged": 370,
+      "coverage": 0.622
+    },
+    {
+      "venue": "kdd",
+      "year": 2025,
+      "listed": 802,
+      "pdf_obtained": 474,
+      "judged": 474,
+      "coverage": 0.591
+    },
+    {
+      "venue": "kdd",
+      "year": 2026,
+      "listed": 1420,
+      "pdf_obtained": 759,
+      "judged": 759,
+      "coverage": 0.535
+    },
+    {
+      "venue": "neurips",
+      "year": 2024,
+      "listed": 4494,
+      "pdf_obtained": 4426,
+      "judged": 4424,
+      "coverage": 0.984
+    },
+    {
+      "venue": "neurips",
+      "year": 2025,
+      "listed": 5823,
+      "pdf_obtained": 4821,
+      "judged": 4814,
+      "coverage": 0.827
+    },
+    {
+      "venue": "sigir",
+      "year": 2024,
+      "listed": 364,
+      "pdf_obtained": 204,
+      "judged": 204,
+      "coverage": 0.56
+    },
+    {
+      "venue": "sigir",
+      "year": 2025,
+      "listed": 494,
+      "pdf_obtained": 254,
+      "judged": 254,
+      "coverage": 0.514
+    },
+    {
+      "venue": "sigir",
+      "year": 2026,
+      "listed": 651,
+      "pdf_obtained": 325,
+      "judged": 325,
+      "coverage": 0.499
+    },
+    {
+      "venue": "sigmod",
+      "year": 2024,
+      "listed": 248,
+      "pdf_obtained": 94,
+      "judged": 94,
+      "coverage": 0.379
+    },
+    {
+      "venue": "sigmod",
+      "year": 2025,
+      "listed": 374,
+      "pdf_obtained": 162,
+      "judged": 162,
+      "coverage": 0.433
+    },
+    {
+      "venue": "sigmod",
+      "year": 2026,
+      "listed": 254,
+      "pdf_obtained": 93,
+      "judged": 93,
+      "coverage": 0.366
+    },
+    {
+      "venue": "vldb",
+      "year": 2024,
+      "listed": 357,
+      "pdf_obtained": 357,
+      "judged": 357,
+      "coverage": 1.0
+    },
+    {
+      "venue": "vldb",
+      "year": 2025,
+      "listed": 434,
+      "pdf_obtained": 434,
+      "judged": 434,
+      "coverage": 1.0
+    },
+    {
+      "venue": "vldb",
+      "year": 2026,
+      "listed": 360,
+      "pdf_obtained": 321,
+      "judged": 321,
+      "coverage": 0.892
+    },
+    {
+      "venue": "wsdm",
+      "year": 2024,
+      "listed": 113,
+      "pdf_obtained": 74,
+      "judged": 74,
+      "coverage": 0.655
+    },
+    {
+      "venue": "wsdm",
+      "year": 2025,
+      "listed": 105,
+      "pdf_obtained": 62,
+      "judged": 62,
+      "coverage": 0.59
+    },
+    {
+      "venue": "wsdm",
+      "year": 2026,
+      "listed": 148,
+      "pdf_obtained": 25,
+      "judged": 25,
+      "coverage": 0.169
+    },
+    {
+      "venue": "www",
+      "year": 2024,
+      "listed": 432,
+      "pdf_obtained": 234,
+      "judged": 234,
+      "coverage": 0.542
+    },
+    {
+      "venue": "www",
+      "year": 2025,
+      "listed": 447,
+      "pdf_obtained": 223,
+      "judged": 223,
+      "coverage": 0.499
+    },
+    {
+      "venue": "www",
+      "year": 2026,
+      "listed": 830,
+      "pdf_obtained": 384,
+      "judged": 384,
+      "coverage": 0.463
+    }
+  ],
+  "validation_against_human_labels": [],
+  "ten_senses_taxonomy_status": "draft",
+  "llm_used": false
+}
